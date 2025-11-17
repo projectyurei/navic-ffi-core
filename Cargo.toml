@@ -1,0 +1,15 @@
+[package]
+name = "navic-ffi-core"
+version = "0.1.0"
+edition = "2025"
+build = "build.rs"
+
+[lib]
+name = "navic_ffi_core"
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+libc = "0.2"
+
+[build-dependencies]
+cc = "1"
